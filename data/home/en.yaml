@@ -1,0 +1,33 @@
+sections: [hero, metrics, cards, cta]
+hero:
+  align: start
+  eyebrow: OPEN SOURCE · ENTERPRISE AGENT PLATFORM
+  title_lines:
+    - words: [{ text: Agents that work reliably within clear boundaries. }]
+  lead: Lantai builds an engineering foundation around workflow execution, capability calls, tenant isolation, and audit. Explore the code and design documents to assess the project for your use case.
+  actions:
+    - { label: Get started, url: docs/quickstart/, icon: fa-solid fa-arrow-right, style: primary }
+    - { label: View on GitHub, url: 'https://github.com/kalandramo/lantai', external: true, style: ghost }
+metrics:
+  title: Verifiable project baseline
+  items:
+    - { value: 15, label: repository guardrails, source: { label: AGENTS.md, url: 'https://github.com/kalandramo/lantai/blob/main/AGENTS.md' } }
+    - { value: 6, label: Makefile check targets, source: { label: Makefile, url: 'https://github.com/kalandramo/lantai/blob/main/Makefile' } }
+    - { value: 4, label: documentation sections }
+cards:
+  eyebrow: EXPLORE LANTAI
+  title: From goals to implementation
+  columns: 3
+  items:
+    - { title: Quick start, desc: Go environment, repository layout, and runnable checks., icon: fa-solid fa-rocket, url: docs/quickstart/ }
+    - { title: Configuration, desc: Workflow, capability manifests, and build tooling., icon: fa-solid fa-sliders, url: docs/configuration/ }
+    - { title: Operations, desc: Repository checks, database migrations, and current operational boundaries., icon: fa-solid fa-shield-halved, url: docs/operations/ }
+    - { title: Reference, desc: Architecture boundaries, interfaces, and tenant isolation rules., icon: fa-solid fa-book-open, url: docs/reference/ }
+    - { title: Releases and downloads, desc: Only published artifacts verified against the upstream repository., icon: fa-solid fa-download, url: downloads/ }
+    - { title: Project blog, desc: A release note will accompany each formal version., icon: fa-solid fa-pen-to-square, url: blog/ }
+cta:
+  title: Start with the source of truth
+  text: Read the quick start and project documents. Check the Lantai repository for the current source before filing an issue or contributing.
+  label: Open the GitHub repository
+  url: 'https://github.com/kalandramo/lantai'
+  style: primary

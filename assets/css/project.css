@@ -1,0 +1,20 @@
+:root {
+  --lantai-ink: #19342f;
+  --lantai-moss: #416a5d;
+  --lantai-citrus: #f2b66d;
+  --lantai-paper: #f8f7f2;
+}
+html { scroll-behavior: smooth; }
+body { font-feature-settings: "kern" 1, "liga" 1; }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 3px solid var(--lantai-citrus);
+  outline-offset: 3px;
+}
+.landing-hero {
+  background: radial-gradient(ellipse at 80% 10%, rgb(242 182 109 / 18%), transparent 36%),
+    linear-gradient(135deg, var(--lantai-paper), #eef2eb);
+}
+.landing-hero h1 { color: var(--lantai-ink); letter-spacing: -0.035em; text-wrap: balance; }
+.landing-hero .lead { max-inline-size: 42rem; }
+.landing-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

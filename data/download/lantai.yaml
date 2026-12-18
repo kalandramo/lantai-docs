@@ -1,0 +1,16 @@
+version: unreleased
+repo: kalandramo/lantai
+published: false
+channels:
+  - id: source
+    kind: pinned
+    title: Source archive
+    title_zh: 源码归档
+    icon: fa-solid fa-code-branch
+    note: No GitHub Release has been published yet.
+    note_zh: 当前仓库尚未发布 GitHub Release。
+    steps:
+      - title: Clone the repository
+        title_zh: 克隆仓库
+        code: git clone https://github.com/kalandramo/lantai.git
+        lang: bash

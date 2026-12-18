@@ -1,0 +1,33 @@
+sections: [hero, metrics, cards, cta]
+hero:
+  align: start
+  eyebrow: 开源 · 企业级智能体平台
+  title_lines:
+    - words: [{ text: 让智能体在清晰边界内，可靠地完成工作。 }]
+  lead: 兰台围绕工作流执行、能力调用、租户隔离与审计构建工程底座。先从代码和设计文档了解当前项目，再判断它是否适合你的场景。
+  actions:
+    - { label: 快速上手, url: docs/quickstart/, icon: fa-solid fa-arrow-right, style: primary }
+    - { label: 查看 GitHub, url: 'https://github.com/kalandramo/lantai', external: true, style: ghost }
+metrics:
+  title: 可核对的工程基线
+  items:
+    - { value: 15, label: 仓库实现护栏, source: { label: AGENTS.md, url: 'https://github.com/kalandramo/lantai/blob/main/AGENTS.md' } }
+    - { value: 6, label: Makefile 自检目标, source: { label: Makefile, url: 'https://github.com/kalandramo/lantai/blob/main/Makefile' } }
+    - { value: 4, label: 本站文档分区 }
+cards:
+  eyebrow: 了解兰台
+  title: 从目标到实现，循序阅读
+  columns: 3
+  items:
+    - { title: 快速上手, desc: Go 环境、仓库结构与实际可运行的检查命令。, icon: fa-solid fa-rocket, url: docs/quickstart/ }
+    - { title: 配置, desc: 工作流、能力清单与构建工具配置。, icon: fa-solid fa-sliders, url: docs/configuration/ }
+    - { title: 运维, desc: 仓库自检、数据库迁移和当前运维边界。, icon: fa-solid fa-shield-halved, url: docs/operations/ }
+    - { title: 参考, desc: 架构边界、接口与租户隔离规则。, icon: fa-solid fa-book-open, url: docs/reference/ }
+    - { title: 版本与下载, desc: 只列出可从上游核验的正式发布与制品。, icon: fa-solid fa-download, url: downloads/ }
+    - { title: 项目博客, desc: 每个正式版本发布时提供对应的版本说明。, icon: fa-solid fa-pen-to-square, url: blog/ }
+cta:
+  title: 先从仓库事实开始
+  text: 阅读快速上手和项目文档；提交问题或贡献前，请以兰台仓库当前内容为准。
+  label: 打开 GitHub 仓库
+  url: 'https://github.com/kalandramo/lantai'
+  style: primary

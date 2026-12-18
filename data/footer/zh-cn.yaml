@@ -1,0 +1,8 @@
+links:
+  - label: GitHub
+    url: https://github.com/kalandramo/lantai
+    external: true
+  - label: 问题反馈
+    url: https://github.com/kalandramo/lantai/issues
+    external: true
+license: 内容与代码许可信息请以源仓库当前声明为准。
