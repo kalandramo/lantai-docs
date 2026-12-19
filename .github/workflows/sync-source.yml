@@ -1,0 +1,50 @@
+name: Sync source documentation
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      source_ref:
+        description: Source branch, tag, or commit to sync
+        required: false
+        default: main
+        type: string
+  repository_dispatch:
+    types: [lantai-source-updated]
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out docs repository
+        uses: actions/checkout@v4
+
+      - name: Check out source repository
+        uses: actions/checkout@v4
+        with:
+          repository: kalandramo/lantai
+          ref: ${{ github.event.client_payload.source_sha || github.event.inputs.source_ref || 'main' }}
+          path: .source
+          fetch-depth: 1
+
+      - name: Sync source material
+        env:
+          SOURCE_REF: ${{ github.event.client_payload.source_ref || github.event.inputs.source_ref || 'main' }}
+        run: python3 scripts/sync-source.py --source-root .source --output assets/source --manifest data/source-manifest.json --source-ref "$SOURCE_REF"
+
+      - name: Commit synchronized material
+        run: |
+          if git diff --quiet -- assets/source data/source-manifest.json; then
+            echo "Source material is already synchronized."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/source data/source-manifest.json
+          commit=$(python3 -c 'import json; print(json.load(open("data/source-manifest.json"))["source_commit"][:12])')
+          git commit -m "chore: sync lantai source $commit"
+          git push

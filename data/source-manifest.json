@@ -1,0 +1,140 @@
+{
+  "source_repository": "github.com/kalandramo/lantai",
+  "source_ref": "main",
+  "source_commit": "15bab60674996dd6d63bde0b624412d1d295a4e6",
+  "source_commit_date": "2026-12-20T01:11:08+08:00",
+  "requested_paths": [
+    "README.md",
+    "CHANGELOG.md",
+    "docs/**/*.md"
+  ],
+  "missing_paths": [
+    "CHANGELOG.md"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "0ae68a0355f2833c008ce56309baa9fb5522bee942cd6384199c4bdcef8fc36a"
+    },
+    {
+      "path": "docs/a1-architecture.md",
+      "sha256": "b308f615cc532eafdcbd8f37f87519bfa7f4981ae4a48723d968f398992bfc03"
+    },
+    {
+      "path": "docs/b1-requirements-pack.md",
+      "sha256": "66843b9be3b659c1102aebfa02d6cca93a52ebc311ace2ece031903555e0df53"
+    },
+    {
+      "path": "docs/b2-lower-contracts.md",
+      "sha256": "9114b7a7e5f2130f62c9fbbfc1916616ce016700a9fcc9aa56c3aaea104bff9c"
+    },
+    {
+      "path": "docs/b2-upper-contracts.md",
+      "sha256": "9e3cd66167886cc8687c6eae2698512aa2ef9490ab53124b5c8e682a4ad032df"
+    },
+    {
+      "path": "docs/c15-repo-guardrails.md",
+      "sha256": "88038a9af6a4ccf04a5bfddd65ebb147ee8ef803e3bc37a9f87dd3a8b8224a49"
+    },
+    {
+      "path": "docs/changes/P0-CR-09-bootstrap-imports.md",
+      "sha256": "df636ed84544c4e06c829a6d1e6ebb9ab1a0fad24bb3f27ba9cbd85319058e1f"
+    },
+    {
+      "path": "docs/changes/P0-CR-10-tenant-discovery.md",
+      "sha256": "37641889c96d6f625c886fbee7eb0f39e4474ef86ac2796ed5dc4ca5988db5e4"
+    },
+    {
+      "path": "docs/changes/P0-CR-11-bootstrap-platform-provider.md",
+      "sha256": "525ce0fa5d3ce8f46592b4d670a8ce1a3f28ef293faf2a83b36baef6d69c859b"
+    },
+    {
+      "path": "docs/changes/P0-CR-12-bald-version-alignment.md",
+      "sha256": "5c8dd4c00ea332a8c355c9aafea67f4f0e97542e96236ba3a47758f3d4327598"
+    },
+    {
+      "path": "docs/changes/P0-CR-13-bald-root-module-migration.md",
+      "sha256": "e90c8aba252b541bf5767f19e1cf1ad2303b837e3d76eb332af80c3ecca23915"
+    },
+    {
+      "path": "docs/changes/P0-CR-13-run-execution-context.md",
+      "sha256": "f0deb0b77ac271e23873213374ab6342a4b4457bcd0098f5b9d7e52ecaf3ae71"
+    },
+    {
+      "path": "docs/changes/P0-CR-26-feishu-local-long-connection.md",
+      "sha256": "991923c15428d20a2297633158db99b10d9f56dd783f6ff508f8c4e4222addd3"
+    },
+    {
+      "path": "docs/changes/P0-CR-27-channel-trigger-delivery.md",
+      "sha256": "b1c04c3c456bede065cd1097211d1a7b310a1f6a41da221626aaff013a9f2d26"
+    },
+    {
+      "path": "docs/changes/P0-CR-28-card-action-token.md",
+      "sha256": "363d119b1b437d3b3c2f6044a3a355e4ef5eb06b9ec55f37343f2ee4bb802f3e"
+    },
+    {
+      "path": "docs/changes/P0-CR-29-bald-v0.83-upgrade.md",
+      "sha256": "40b07e9e3d9990a5092b1e870fbeca06e673e1e6bed360ea8e6a6e7928f51a86"
+    },
+    {
+      "path": "docs/changes/P0-CR-30-feishu-file-download.md",
+      "sha256": "ed506ea04a25416b16080c5758741a617949d88262dc973550e65abeda1e25ea"
+    },
+    {
+      "path": "docs/changes/P0-CR-31-sandbox-manager-service-contract.md",
+      "sha256": "f8988f8ef67b3342ec7724e7e277905ade8c6d15b17eaacd17de85164b9d949b"
+    },
+    {
+      "path": "docs/changes/P0-CR-32-cubesandbox-lantai-template.md",
+      "sha256": "c8d0a96615cffc0a2a45015dae0c7bafd9aace0b58132b7ce37be3ca12be4bfd"
+    },
+    {
+      "path": "docs/changes/P0-G2-workflow-backend.md",
+      "sha256": "475855c0842131c0a07ab8417d6e893263d29f701c24fc55940368c3b1aa25d2"
+    },
+    {
+      "path": "docs/configuration/README.md",
+      "sha256": "5e12a8c5e44dbe045f77c4b3925efd48232455a63db56f3d547844bd07e7598f"
+    },
+    {
+      "path": "docs/decisions-log.md",
+      "sha256": "6c69c454f01844658a8924275d29c113c6845d324d2636946e53ffc1343abc1b"
+    },
+    {
+      "path": "docs/guardrail-pack.md",
+      "sha256": "5a2f251f6c956cc770ae2054c6fceb06b809fa922f271f9edd0ec3959bb2bd10"
+    },
+    {
+      "path": "docs/operations/README.md",
+      "sha256": "38845b171afc59fdafcdb86f1dddc57493a6f72d87099e2eec9ca9e7dcd77bdc"
+    },
+    {
+      "path": "docs/operations/documentation-sync.md",
+      "sha256": "2b789539d53c470ff32e528707421ba80e10efd9d256a3adcf5bbb1522d7ea22"
+    },
+    {
+      "path": "docs/overview.md",
+      "sha256": "a0be65b076af8becebaa144137df8e93167fbe79276cc047783668e00abd018c"
+    },
+    {
+      "path": "docs/p0-foundation-stage.md",
+      "sha256": "444eb63d2d5afdb23bf1831143e52e83d6020eeb30f2a2b863ed05884a89932f"
+    },
+    {
+      "path": "docs/p0-load-report.md",
+      "sha256": "85164f6b78c71a9c498d096382760f38a937bd52d43901a7cd8776217a503fde"
+    },
+    {
+      "path": "docs/quickstart/README.md",
+      "sha256": "1dbe430467e63a802671bf33e2e4a4e6ce1c0a69d81319e120a3c9b6d8ec62c6"
+    },
+    {
+      "path": "docs/reference/README.md",
+      "sha256": "5f67342398595cff8070cf615497fcd33c8813d2f8194903839d2c78ae6797df"
+    },
+    {
+      "path": "docs/release/README.md",
+      "sha256": "49c5e9413b4508fcc3c037b19093a0201e6ac394536446c5f1f2c63429686c23"
+    }
+  ]
+}

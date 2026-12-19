@@ -4,3 +4,6 @@
 /.hugo_cache/
 go.work
 go.work.sum
+.source/
+
+__pycache__/
