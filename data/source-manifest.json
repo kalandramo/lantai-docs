@@ -1,8 +1,8 @@
 {
   "source_repository": "github.com/kalandramo/lantai",
   "source_ref": "main",
-  "source_commit": "1b869d5ee70c84e24288992d19775f55cc3794a2",
-  "source_commit_date": "2026-12-20T10:06:11+08:00",
+  "source_commit": "426e71b1893fdeb6a28de1063c38c2ca36dd1cb7",
+  "source_commit_date": "2026-12-20T12:29:15+08:00",
   "requested_paths": [
     "README.md",
     "CHANGELOG.md",
@@ -66,7 +66,7 @@
     },
     {
       "path": "docs/changes/P0-CR-27-channel-trigger-delivery.md",
-      "sha256": "e4cf9ba3addebea025c6de6aa76ded3a3113384b1f57b070404a0bae906f9f9c"
+      "sha256": "ddd3d3f00027a4f1406ca3c4869e963af096b78603d4c82729882ffe3d8ac773"
     },
     {
       "path": "docs/changes/P0-CR-28-card-action-token.md",
@@ -97,12 +97,16 @@
       "sha256": "475855c0842131c0a07ab8417d6e893263d29f701c24fc55940368c3b1aa25d2"
     },
     {
+      "path": "docs/changes/P1-CR-33-bald-v0.85.1-strict-contract.md",
+      "sha256": "a39dd139a31425dae258cfa596cdd066abbdc1d02af9547c19dd6576d76d62ff"
+    },
+    {
       "path": "docs/configuration/README.md",
       "sha256": "5e12a8c5e44dbe045f77c4b3925efd48232455a63db56f3d547844bd07e7598f"
     },
     {
       "path": "docs/decisions-log.md",
-      "sha256": "6c69c454f01844658a8924275d29c113c6845d324d2636946e53ffc1343abc1b"
+      "sha256": "be7b4467d7e67bb2df676043c2ef6d0bab00e9c9fcb727a2360f09b7709e1a3d"
     },
     {
       "path": "docs/guardrail-pack.md",
@@ -122,7 +126,7 @@
     },
     {
       "path": "docs/p0-foundation-stage.md",
-      "sha256": "444eb63d2d5afdb23bf1831143e52e83d6020eeb30f2a2b863ed05884a89932f"
+      "sha256": "06765ca6b31ad9388562baf0fb3e3c32955d525053a2dcd45df3dfa2678eafe7"
     },
     {
       "path": "docs/p0-load-report.md",
