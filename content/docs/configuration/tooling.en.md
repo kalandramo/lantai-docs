@@ -14,4 +14,4 @@ Tool configuration lives in the repository root:
 | `sqlc.yaml` | PostgreSQL queries, schema, and Go code generation settings |
 | `migrations/` | Database migration files |
 
-Consult these files directly for configuration keys and dependency versions. The Go module is `github.com/kalandramo/lantai` and declares Go `1.27.1`.
+Consult these files directly for configuration keys and dependency versions. The Go module is `github.com/kalandramo/lantai` and declares Go `1.27.5`.

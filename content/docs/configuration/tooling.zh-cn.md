@@ -14,4 +14,4 @@ weight: 30
 | `sqlc.yaml` | PostgreSQL 查询、Schema 与 Go 代码生成设置 |
 | `migrations/` | 数据库迁移文件 |
 
-配置键和依赖版本应直接查阅这些文件。仓库 Go 模块声明为 `github.com/kalandramo/lantai`，Go 版本为 `1.27.1`。
+配置键和依赖版本应直接查阅这些文件。仓库 Go 模块声明为 `github.com/kalandramo/lantai`，Go 版本为 `1.27.5`。

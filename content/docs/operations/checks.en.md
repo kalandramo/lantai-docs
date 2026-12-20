@@ -11,6 +11,7 @@ make structure-check
 make dep-check
 make tenant-isolation-check
 make capability-lint
+make vet
 make lint
 make test
 make proto-lint

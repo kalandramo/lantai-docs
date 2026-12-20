@@ -1,12 +1,12 @@
 ---
 title: Environment and build
-description: Build from source and run tests with the Go 1.27.1 module declaration.
+description: Build from source and run tests with the Go 1.27.5 module declaration.
 weight: 10
 ---
 
 ## Prerequisites {#prerequisites}
 
-`go.mod` declares Go `1.27.1`. Clone the repository and enter its root:
+`go.mod` declares Go `1.27.5`. Clone the repository and enter its root:
 
 ```bash
 git clone https://github.com/kalandramo/lantai.git

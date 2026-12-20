@@ -1,12 +1,12 @@
 ---
 title: 环境与构建
-description: 使用 Go 1.27.1 模块构建源码并运行测试。
+description: 使用 Go 1.27.5 模块构建源码并运行测试。
 weight: 10
 ---
 
 ## 准备环境 {#prerequisites}
 
-`go.mod` 声明 Go `1.27.1`。克隆仓库并进入根目录：
+`go.mod` 声明 Go `1.27.5`。克隆仓库并进入根目录：
 
 ```bash
 git clone https://github.com/kalandramo/lantai.git

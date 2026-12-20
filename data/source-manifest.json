@@ -1,8 +1,8 @@
 {
   "source_repository": "github.com/kalandramo/lantai",
   "source_ref": "main",
-  "source_commit": "54a93643c54f243cd0ca7e58238d28f66cb3cd04",
-  "source_commit_date": "2026-12-20T02:25:34+08:00",
+  "source_commit": "520946a131154a048e144bf5e15f5aeb84e3afc7",
+  "source_commit_date": "2026-12-20T09:50:13+08:00",
   "requested_paths": [
     "README.md",
     "CHANGELOG.md",
@@ -14,7 +14,7 @@
   "files": [
     {
       "path": "README.md",
-      "sha256": "0ae68a0355f2833c008ce56309baa9fb5522bee942cd6384199c4bdcef8fc36a"
+      "sha256": "62342888eb098ac55d21c9deb5ed1b9b6580942d1eb7abb1f67764a49747132a"
     },
     {
       "path": "docs/a1-architecture.md",
@@ -34,7 +34,7 @@
     },
     {
       "path": "docs/c15-repo-guardrails.md",
-      "sha256": "88038a9af6a4ccf04a5bfddd65ebb147ee8ef803e3bc37a9f87dd3a8b8224a49"
+      "sha256": "3f590ec32acfc6ec2a997960307dd739a926dbd087892a0406b51686a027d66f"
     },
     {
       "path": "docs/changes/P0-CR-09-bootstrap-imports.md",
@@ -66,7 +66,7 @@
     },
     {
       "path": "docs/changes/P0-CR-27-channel-trigger-delivery.md",
-      "sha256": "b1c04c3c456bede065cd1097211d1a7b310a1f6a41da221626aaff013a9f2d26"
+      "sha256": "e4cf9ba3addebea025c6de6aa76ded3a3113384b1f57b070404a0bae906f9f9c"
     },
     {
       "path": "docs/changes/P0-CR-28-card-action-token.md",
@@ -89,6 +89,10 @@
       "sha256": "c8d0a96615cffc0a2a45015dae0c7bafd9aace0b58132b7ce37be3ca12be4bfd"
     },
     {
+      "path": "docs/changes/P0-CR-33-project-contract-layout.md",
+      "sha256": "a15433b94bb35c2145473e356eb12c36f560e192e9649044264ab8940c441820"
+    },
+    {
       "path": "docs/changes/P0-G2-workflow-backend.md",
       "sha256": "475855c0842131c0a07ab8417d6e893263d29f701c24fc55940368c3b1aa25d2"
     },
@@ -106,7 +110,7 @@
     },
     {
       "path": "docs/operations/README.md",
-      "sha256": "38845b171afc59fdafcdb86f1dddc57493a6f72d87099e2eec9ca9e7dcd77bdc"
+      "sha256": "4b67372d68f9e8571bc99cc9d7c7bcdfd10bfa55e0fd6c775f23d8e10eeb0e63"
     },
     {
       "path": "docs/operations/documentation-sync.md",
