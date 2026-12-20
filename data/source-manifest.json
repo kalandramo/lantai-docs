@@ -1,8 +1,8 @@
 {
   "source_repository": "github.com/kalandramo/lantai",
   "source_ref": "main",
-  "source_commit": "520946a131154a048e144bf5e15f5aeb84e3afc7",
-  "source_commit_date": "2026-12-20T09:50:13+08:00",
+  "source_commit": "36cc328ce6bc30901d3f4be6b64408ec9ada51cc",
+  "source_commit_date": "2026-12-20T09:51:11+08:00",
   "requested_paths": [
     "README.md",
     "CHANGELOG.md",
