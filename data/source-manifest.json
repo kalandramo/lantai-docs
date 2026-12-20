@@ -1,8 +1,8 @@
 {
   "source_repository": "github.com/kalandramo/lantai",
   "source_ref": "main",
-  "source_commit": "36cc328ce6bc30901d3f4be6b64408ec9ada51cc",
-  "source_commit_date": "2026-12-20T09:51:11+08:00",
+  "source_commit": "e647e9be916e8dcd21ff2b1eef25c423a2d2d859",
+  "source_commit_date": "2026-12-20T09:58:11+08:00",
   "requested_paths": [
     "README.md",
     "CHANGELOG.md",
@@ -90,7 +90,7 @@
     },
     {
       "path": "docs/changes/P0-CR-33-project-contract-layout.md",
-      "sha256": "a15433b94bb35c2145473e356eb12c36f560e192e9649044264ab8940c441820"
+      "sha256": "cd36696600765e06ba994ac9c750b9b6ce74813177c99fac395071b14657c01a"
     },
     {
       "path": "docs/changes/P0-G2-workflow-backend.md",
