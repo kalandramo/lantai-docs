@@ -6,7 +6,8 @@
   "requested_paths": [
     "README.md",
     "CHANGELOG.md",
-    "docs/**/*.md"
+    "docs/**/*.md",
+    "spec/**/*.md"
   ],
   "missing_paths": [
     "CHANGELOG.md"
@@ -167,6 +168,66 @@
     {
       "path": "docs/release/README.md",
       "sha256": "49c5e9413b4508fcc3c037b19093a0201e6ac394536446c5f1f2c63429686c23"
+    },
+    {
+      "path": "spec/acceptance/capability-budget-ledger.md",
+      "sha256": "ffaeebbe0c5f221505efd9e3f67e2ef7103b6100e8b0ad4dd34d92c8216c1b5a"
+    },
+    {
+      "path": "spec/acceptance/capability-policy.md",
+      "sha256": "9be8a60a301164b6f5fd83df5667307c63b4830e3137378f2fe65f76e493f2f1"
+    },
+    {
+      "path": "spec/acceptance/capability-rate-limiter.md",
+      "sha256": "931c3d0caff6314ff4526fd719c3e91559ae677a37cc76babf3e8a15de6c33f6"
+    },
+    {
+      "path": "spec/acceptance/project-roadmap.md",
+      "sha256": "4ef0740e2f27d9ce4031a29570c4472d03cd9761ea2df8845a7b868f9d97bfef"
+    },
+    {
+      "path": "spec/acceptance/workflow-foundation.md",
+      "sha256": "6d9ca02d560382c8e131478c563298dc377bda7b2fb6e0337460556deb23cf0d"
+    },
+    {
+      "path": "spec/adr/README.md",
+      "sha256": "3d1d0da507563cb92ae82126fc80301ce7af5aacd9e7210a7b5ecf2bf7b21ff6"
+    },
+    {
+      "path": "spec/adr/workflow-backend-receipt-atomicity.md",
+      "sha256": "6a60f3fde5e3fbcd077c7fc3f23aee83f73bc5b89fd226e0601c22c666436f9b"
+    },
+    {
+      "path": "spec/idea/README.md",
+      "sha256": "3f031453668d163b9d3d6084c5d3b86dc6aa2925c4ecd9846264bd49e18592fe"
+    },
+    {
+      "path": "spec/index.md",
+      "sha256": "8023b22f475013f49c4c2b4f58cf74133e9fa3995ed3be60645dc2d5957e910c"
+    },
+    {
+      "path": "spec/logs/2026-12-20-session-extraction.md",
+      "sha256": "d1721d8e1196beaaf331debc8dd1f2567395379b0e886f6989cec2ddf43482a3"
+    },
+    {
+      "path": "spec/logs/README.md",
+      "sha256": "8ab64bd72d449128fde8cadd1289be1359235edc9943a0f7dca73a09e31086c2"
+    },
+    {
+      "path": "spec/spec/capability-policy.md",
+      "sha256": "48eedab0765e51d08f6315dd659b0ea2e37bc0a6bde3b0b91a6ba1d7585da54b"
+    },
+    {
+      "path": "spec/spec/capability-rate-limiter.md",
+      "sha256": "27fe1af9c36c70f06a1248acd0129fa8d8647d8cc8c8b1c9051be4c846f7a110"
+    },
+    {
+      "path": "spec/spec/project-roadmap.md",
+      "sha256": "cf88f18786ab42a32fda894c23275fc4f4d8b4928430c420a369416d4fdac6ef"
+    },
+    {
+      "path": "spec/spec/workflow-foundation.md",
+      "sha256": "7d441412040918d52c0ff59c6f9568ecbcff38fe3128ab90ba2f4bdcbf768a1a"
     }
   ]
 }

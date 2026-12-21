@@ -17,6 +17,7 @@ languages:
     menus:
       main:
         - { name: 文档, pageRef: /docs, weight: 10 }
+        - { name: 开发规格, pageRef: /spec, weight: 15 }
         - { name: 博客, pageRef: /blog, weight: 20 }
         - { name: 下载, pageRef: /downloads, weight: 30 }
   en:
@@ -29,6 +30,7 @@ languages:
     menus:
       main:
         - { name: Docs, pageRef: /docs, weight: 10 }
+        - { name: Specifications, pageRef: /spec, weight: 15 }
         - { name: Blog, pageRef: /blog, weight: 20 }
         - { name: Downloads, pageRef: /downloads, weight: 30 }
 markup:

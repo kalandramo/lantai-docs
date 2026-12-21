@@ -7,3 +7,5 @@ go.work.sum
 .source/
 
 __pycache__/
+
+.dev/
