@@ -2,6 +2,7 @@
 title: "ADR：Workflow 后端与渠道 receipt 的原子性边界"
 description: "源文件：spec/adr/workflow-backend-receipt-atomicity.md"
 type: docs
+aliases: ["/zh-cn/spec/source/adr/workflow-backend-receipt-atomicity/"]
 ---
 
 源文件：[spec/adr/workflow-backend-receipt-atomicity.md](https://github.com/kalandramo/lantai/blob/1d3c2517679e340a574b1b8a4271a07093869578/spec/adr/workflow-backend-receipt-atomicity.md) · 提交：`1d3c2517679e340a574b1b8a4271a07093869578`。

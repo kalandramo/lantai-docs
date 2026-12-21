@@ -23,6 +23,13 @@ SPEC_SECTION_TITLES = {
     "adr": "架构决策",
     "logs": "工作记录",
 }
+SPEC_SECTION_TITLES_EN = {
+    "idea": "Ideas",
+    "spec": "Feature specifications",
+    "acceptance": "Acceptance contracts",
+    "adr": "Architecture decisions",
+    "logs": "Work logs",
+}
 MARKDOWN_LINK = re.compile(r"(?<!!)\]\(([^)]+)\)")
 
 
@@ -33,8 +40,8 @@ def git(source_root: Path, *args: str) -> str:
 
 
 def committed_markdown(source_root: Path, directory: str) -> list[Path]:
-    paths = git(source_root, "ls-tree", "-r", "--name-only", "HEAD", "--", directory)
-    return [source_root / path for path in paths.splitlines() if path.endswith(".md")]
+    paths = git(source_root, "ls-tree", "-r", "--name-only", "-z", "HEAD", "--", directory)
+    return [source_root / path for path in paths.split("\0") if path.endswith(".md")]
 
 
 def sha256(path: Path) -> str:
@@ -94,6 +101,7 @@ def render_spec_page(source_root: Path, source_relative: Path, commit: str) -> s
         f"title: {json.dumps(title, ensure_ascii=False)}\n"
         f"description: {json.dumps('源文件：' + source_relative.as_posix(), ensure_ascii=False)}\n"
         "type: docs\n"
+        f"aliases: [{json.dumps('/zh-cn/spec/source/' + source_relative.relative_to(SPEC_ROOT).with_suffix('').as_posix().replace('/index', '/contract-index').lower() + '/', ensure_ascii=False)}]\n"
         "---\n\n"
     )
     origin = source_permalink(source_root, source_relative, source_relative.name, commit)
@@ -102,7 +110,11 @@ def render_spec_page(source_root: Path, source_relative: Path, commit: str) -> s
 
 def sync_spec_pages(source_root: Path, output_root: Path, commit: str) -> list[str]:
     if output_root.exists():
-        shutil.rmtree(output_root)
+        for path in output_root.iterdir():
+            if path.is_dir():
+                shutil.rmtree(path)
+            elif path.name not in {"_index.zh-cn.md", "_index.en.md"}:
+                path.unlink()
     output_root.mkdir(parents=True, exist_ok=True)
 
     source_spec_root = source_root / SPEC_ROOT
@@ -121,23 +133,8 @@ def sync_spec_pages(source_root: Path, output_root: Path, commit: str) -> list[s
         )
         synced.append(relative.as_posix())
 
-    source_index = output_root / "_index.zh-cn.md"
-    links = [
-        "---",
-        'title: "规格与工程契约源文件"',
-        'description: "来自兰台代码仓 spec/ 的完整 Markdown 镜像。"',
-        "type: docs",
-        "---",
-        "",
-        "此处按源仓目录发布 spec/**/*.md，包含想法、功能规格、验收契约、架构决策和工作记录。",
-        f"同步来源：github.com/kalandramo/lantai，提交 {commit}。",
-        "",
-        "## 目录",
-        "",
-    ]
     for section, title in SPEC_SECTION_TITLES.items():
         if any(path.startswith(section + "/") for path in synced):
-            links.append(f"- [{title}](./{section}/)")
             section_index = output_root / section / "_index.zh-cn.md"
             section_index.parent.mkdir(parents=True, exist_ok=True)
             section_index.write_text(
@@ -145,11 +142,21 @@ def sync_spec_pages(source_root: Path, output_root: Path, commit: str) -> list[s
                 f"title: {json.dumps(title, ensure_ascii=False)}\n"
                 f"description: {json.dumps('兰台源码 spec/' + section + '/ 目录的同步文档。', ensure_ascii=False)}\n"
                 "type: docs\n"
+                f"aliases: [/zh-cn/spec/source/{section}/]\n"
                 "---\n\n"
                 f"此目录同步自兰台源码仓 spec/{section}/。页面内容以各 Markdown 文件为准。\n",
                 encoding="utf-8",
             )
-    source_index.write_text("\n".join(links) + "\n", encoding="utf-8")
+            section_index.with_name("_index.en.md").write_text(
+                "---\n"
+                f"title: {json.dumps(SPEC_SECTION_TITLES_EN[section], ensure_ascii=False)}\n"
+                f"description: {json.dumps('Lantai spec/' + section + '/ source documents.', ensure_ascii=False)}\n"
+                "type: docs\n"
+                "---\n\n"
+                "The authoritative source documents in this section are currently maintained in Simplified Chinese. "
+                f"Browse the [Chinese section](/zh-cn/spec/{section}/).\n",
+                encoding="utf-8",
+            )
     directories = set()
     for page in output_root.rglob("*.md"):
         directory = page.parent
@@ -172,7 +179,7 @@ def main() -> None:
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--source-ref", default="main")
     parser.add_argument("--manifest", type=Path)
-    parser.add_argument("--spec-content-output", type=Path, default=Path("content/spec/source"))
+    parser.add_argument("--spec-content-output", type=Path, default=Path("content/spec"))
     args = parser.parse_args()
 
     source_root = args.source_root.resolve()

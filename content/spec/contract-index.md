@@ -2,6 +2,7 @@
 title: "Lantai 工程契约索引"
 description: "源文件：spec/index.md"
 type: docs
+aliases: ["/zh-cn/spec/source/index/"]
 ---
 
 源文件：[spec/index.md](https://github.com/kalandramo/lantai/blob/1d3c2517679e340a574b1b8a4271a07093869578/spec/index.md) · 提交：`1d3c2517679e340a574b1b8a4271a07093869578`。

@@ -2,6 +2,7 @@
 title: "Capability Limiter 验收"
 description: "源文件：spec/acceptance/capability-rate-limiter.md"
 type: docs
+aliases: ["/zh-cn/spec/source/acceptance/capability-rate-limiter/"]
 ---
 
 源文件：[spec/acceptance/capability-rate-limiter.md](https://github.com/kalandramo/lantai/blob/1d3c2517679e340a574b1b8a4271a07093869578/spec/acceptance/capability-rate-limiter.md) · 提交：`1d3c2517679e340a574b1b8a4271a07093869578`。

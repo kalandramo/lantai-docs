@@ -2,6 +2,7 @@
 title: "Workflow Foundation：PG/Temporal 混合执行"
 description: "源文件：spec/spec/workflow-foundation.md"
 type: docs
+aliases: ["/zh-cn/spec/source/spec/workflow-foundation/"]
 ---
 
 源文件：[spec/spec/workflow-foundation.md](https://github.com/kalandramo/lantai/blob/1d3c2517679e340a574b1b8a4271a07093869578/spec/spec/workflow-foundation.md) · 提交：`1d3c2517679e340a574b1b8a4271a07093869578`。

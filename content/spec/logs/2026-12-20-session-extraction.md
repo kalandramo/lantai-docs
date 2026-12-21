@@ -2,6 +2,7 @@
 title: "开发会话提炼记录（2026-12-20）"
 description: "源文件：spec/logs/2026-12-20-session-extraction.md"
 type: docs
+aliases: ["/zh-cn/spec/source/logs/2026-12-20-session-extraction/"]
 ---
 
 源文件：[spec/logs/2026-12-20-session-extraction.md](https://github.com/kalandramo/lantai/blob/1d3c2517679e340a574b1b8a4271a07093869578/spec/logs/2026-12-20-session-extraction.md) · 提交：`1d3c2517679e340a574b1b8a4271a07093869578`。

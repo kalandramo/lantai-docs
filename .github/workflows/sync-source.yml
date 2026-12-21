@@ -34,11 +34,11 @@ jobs:
       - name: Sync source material
         env:
           SOURCE_REF: ${{ github.event.client_payload.source_ref || github.event.inputs.source_ref || 'main' }}
-        run: python3 scripts/sync-source.py --source-root .source --output assets/source --manifest data/source-manifest.json --spec-content-output content/spec/source --source-ref "$SOURCE_REF"
+        run: python3 scripts/sync-source.py --source-root .source --output assets/source --manifest data/source-manifest.json --spec-content-output content/spec --source-ref "$SOURCE_REF"
 
       - name: Commit synchronized material
         run: |
-          git add assets/source data/source-manifest.json content/spec/source
+          git add assets/source data/source-manifest.json content/spec
           if git diff --cached --quiet; then
             echo "Source material is already synchronized."
             exit 0

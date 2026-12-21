@@ -190,6 +190,10 @@
       "sha256": "6d9ca02d560382c8e131478c563298dc377bda7b2fb6e0337460556deb23cf0d"
     },
     {
+      "path": "spec/acceptance/生产CapabilityBroker装配-验收.md",
+      "sha256": "8045741f2cd4f2fad56cd76a292a52e1ea7f1f089ab746335b33ecac44202c86"
+    },
+    {
       "path": "spec/adr/README.md",
       "sha256": "3d1d0da507563cb92ae82126fc80301ce7af5aacd9e7210a7b5ecf2bf7b21ff6"
     },
@@ -228,6 +232,10 @@
     {
       "path": "spec/spec/workflow-foundation.md",
       "sha256": "7d441412040918d52c0ff59c6f9568ecbcff38fe3128ab90ba2f4bdcbf768a1a"
+    },
+    {
+      "path": "spec/spec/生产CapabilityBroker装配-设计.md",
+      "sha256": "0583bdbb9421a64fea877ae014db10b12b1aeff1bbf2f05260356921dddeba4c"
     }
   ]
 }

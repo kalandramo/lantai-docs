@@ -2,6 +2,7 @@
 title: "Capability 策略验收契约（C13 v1）"
 description: "源文件：spec/acceptance/capability-policy.md"
 type: docs
+aliases: ["/zh-cn/spec/source/acceptance/capability-policy/"]
 ---
 
 源文件：[spec/acceptance/capability-policy.md](https://github.com/kalandramo/lantai/blob/1d3c2517679e340a574b1b8a4271a07093869578/spec/acceptance/capability-policy.md) · 提交：`1d3c2517679e340a574b1b8a4271a07093869578`。

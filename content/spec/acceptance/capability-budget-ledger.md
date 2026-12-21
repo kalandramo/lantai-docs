@@ -2,6 +2,7 @@
 title: "Capability Broker 预算账本验收契约"
 description: "源文件：spec/acceptance/capability-budget-ledger.md"
 type: docs
+aliases: ["/zh-cn/spec/source/acceptance/capability-budget-ledger/"]
 ---
 
 源文件：[spec/acceptance/capability-budget-ledger.md](https://github.com/kalandramo/lantai/blob/1d3c2517679e340a574b1b8a4271a07093869578/spec/acceptance/capability-budget-ledger.md) · 提交：`1d3c2517679e340a574b1b8a4271a07093869578`。

@@ -6,5 +6,5 @@
 - Do not invent releases, package links, checksums, performance figures, users, or testimonials.
 - Keep Chinese and English content aligned. Do not translate identifiers or command examples.
 - The OINK module is pinned in go.mod; keep output and Goldmark settings in hugo.yml.
-- assets/source/, content/spec/source/, and data/source-manifest.json are generated from committed files in github.com/kalandramo/lantai by the sync workflow; do not edit them by hand. Publish all spec/**/*.md, including idea/ and logs/, as a generated Chinese source view. The English entry links to that view and identifies its language.
+- assets/source/, content/spec/ (except its hand-written language entry pages), and data/source-manifest.json are generated from committed files in github.com/kalandramo/lantai by the sync workflow; do not edit generated pages by hand. Publish all spec/**/*.md, including idea/ and logs/, as a generated Chinese source view using the same section tree as docs/. The English entry links to the corresponding Chinese section.
 - Public pages remain curated content. Check data/source-manifest.json before copying a command, configuration key, path, version, or release fact into a page.
