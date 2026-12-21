@@ -1,8 +1,8 @@
 {
   "source_repository": "github.com/kalandramo/lantai",
   "source_ref": "main",
-  "source_commit": "426e71b1893fdeb6a28de1063c38c2ca36dd1cb7",
-  "source_commit_date": "2026-12-20T12:29:15+08:00",
+  "source_commit": "1d3c2517679e340a574b1b8a4271a07093869578",
+  "source_commit_date": "2026-12-21T15:51:00+08:00",
   "requested_paths": [
     "README.md",
     "CHANGELOG.md",
@@ -18,7 +18,7 @@
     },
     {
       "path": "docs/a1-architecture.md",
-      "sha256": "b308f615cc532eafdcbd8f37f87519bfa7f4981ae4a48723d968f398992bfc03"
+      "sha256": "9bfdb7355da036eac0e13da61600503a3947d06f14261d6905d2ea3b65d272a5"
     },
     {
       "path": "docs/b1-requirements-pack.md",
@@ -26,7 +26,7 @@
     },
     {
       "path": "docs/b2-lower-contracts.md",
-      "sha256": "9114b7a7e5f2130f62c9fbbfc1916616ce016700a9fcc9aa56c3aaea104bff9c"
+      "sha256": "2d35ed2bfcdcc708e4fb6f548ca6f9e178a08df9fcd660902ccb4cf0d4368731"
     },
     {
       "path": "docs/b2-upper-contracts.md",
@@ -34,7 +34,7 @@
     },
     {
       "path": "docs/c15-repo-guardrails.md",
-      "sha256": "3f590ec32acfc6ec2a997960307dd739a926dbd087892a0406b51686a027d66f"
+      "sha256": "cffd95308fe4571c00b4c99d14716be86f687b7a370906a3888aaa5b928cfdf8"
     },
     {
       "path": "docs/changes/P0-CR-09-bootstrap-imports.md",
@@ -101,12 +101,36 @@
       "sha256": "a39dd139a31425dae258cfa596cdd066abbdc1d02af9547c19dd6576d76d62ff"
     },
     {
+      "path": "docs/changes/P1-CR-34-broker-budget-idempotency.md",
+      "sha256": "9de324adeba3be5641dcf5a362cc5425cd91312d58e539525fd468acc1023b87"
+    },
+    {
+      "path": "docs/changes/P1-CR-35-capability-policy-contract.md",
+      "sha256": "d9c851ba663adbc62be932caf4719964cc52e8f3c605bf94657d5fe09ff6d663"
+    },
+    {
+      "path": "docs/changes/P1-CR-36-capability-catalog-tenant-scope.md",
+      "sha256": "5dbb601e55d5dadd8389697e9e23fa83c640707ee3a26422b731871b09927655"
+    },
+    {
+      "path": "docs/changes/P1-CR-37-capability-rate-limiter.md",
+      "sha256": "b5f48284ae8720ef08f2aa288f080e6bbc836b7618b5963ce752ea075cee7ad3"
+    },
+    {
+      "path": "docs/changes/P1-CR-38-production-capability-broker.md",
+      "sha256": "0022d1e75406e1527f70f322f56bc25194aa440ab2ebc996222bec851132eeff"
+    },
+    {
+      "path": "docs/changes/P1-CR-39-compensation-input-map.md",
+      "sha256": "d118d8d0f535ea6c4d8cf88df2309a6166fa483eab15d3c440159870ae22d759"
+    },
+    {
       "path": "docs/configuration/README.md",
       "sha256": "5e12a8c5e44dbe045f77c4b3925efd48232455a63db56f3d547844bd07e7598f"
     },
     {
       "path": "docs/decisions-log.md",
-      "sha256": "be7b4467d7e67bb2df676043c2ef6d0bab00e9c9fcb727a2360f09b7709e1a3d"
+      "sha256": "82fc98e5754cf3bf2dee4dbfc132525bea5ab1b233ae8d930239ca6dab4a88e8"
     },
     {
       "path": "docs/guardrail-pack.md",
@@ -122,7 +146,7 @@
     },
     {
       "path": "docs/overview.md",
-      "sha256": "a0be65b076af8becebaa144137df8e93167fbe79276cc047783668e00abd018c"
+      "sha256": "0a4cac8f0e47f75fbd5969272e87f2fed6652af4d0f0b6836111f8cae1127014"
     },
     {
       "path": "docs/p0-foundation-stage.md",
